@@ -19,11 +19,11 @@ O painel de controle inicial do sistema. Exibe o capital total investido no esto
 Formulário para registrar novos itens no inventário. Solicita dados essenciais para a gestão, como SKU (código de barras), preço de custo, preço de venda, lote e estoque mínimo de segurança.
 
 ### 4. Cadastro Preenchido
-![Catálogo Preenchido](fotos/catalogo-utilizando.png)
+![Catálogo Preenchido](fotos/catalogo-ultilizando.png)
 Exemplo de cadastro realizado. O sistema permite definir o tempo de entrega do fornecedor (Lead Time) e a margem de segurança mínima para que os alertas de reposição de estoque funcionem.
 
 ### 5. Compra de Estoque (Entrada)
-![Comprar Estoque](fotos/movimentacoes-estoque.png)
+![Comprar Estoque](fotos/movimentacao-estoque.png)
 Tela para registrar a chegada de mercadorias. Ao lançar a quantidade comprada e o valor pago, o sistema atualiza o estoque e recalcula o custo médio do produto.
 
 ### 6. Venda de Produto (Saída)
