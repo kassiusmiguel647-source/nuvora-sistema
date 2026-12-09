@@ -1,0 +1,5 @@
+ID,SKU,Produto,Categoria,Preco_Compra,Preco_Venda,Estoque_Atual,Estoque_Minimo,Lead_Time_Dias,Lote,Validade,Ultima_Venda
+1,789123,Coca-Cola Lata 350ml,Bebidas,2.5,4.5,0,12,3,L2024A,,2026-12-09
+2,789456,Salgado Assado Frango,Padaria,3.0,7.0,12,10,1,,,2026-12-09
+3,789789,Cerveja Heineken 330ml,Bebidas,4.5,8.5,0,24,5,,,2026-12-09
+4,789000,Chocolate Snickers,Doces,2.0,5.0,35,15,4,,,2026-12-09

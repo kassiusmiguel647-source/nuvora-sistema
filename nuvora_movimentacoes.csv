@@ -1,0 +1,8 @@
+Data,ID_Produto,Produto,Tipo,Quantidade,Valor_Unitario,Total,Observacao
+08/12/2026 21:44,1,Camiseta,Entrada (Compra),1,0.0,0.0,
+08/12/2026 21:45,1,Camiseta,Saída (Venda),38,60.0,2280.0,
+08/12/2026 21:51,1,Calcinha,Entrada (Compra),1,40.0,40.0,
+08/12/2026 22:38,1,Cacau em pó,Entrada (Compra),1000,18.5,18500.0,
+08/12/2026 22:40,1,Cacau em pó,Saída (Venda),153,18.5,2830.5,
+08/12/2026 22:41,1,Cacau em pó,Perda / Avaria,58,18.5,1073.0,
+08/12/2026 22:59,1,Capinha de celular,Entrada,500,5.0,2500.0,

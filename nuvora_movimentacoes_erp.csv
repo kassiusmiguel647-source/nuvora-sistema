@@ -1,0 +1,10 @@
+Data,ID_Produto,Produto,Tipo,Quantidade,Valor_Unitario,Total,Observacao
+09/12/2026 00:36,1,Coca-Cola Lata 350ml,Entrada,60,2.5,150.0,
+09/12/2026 00:36,2,Salgado Assado Frango,Entrada,30,3.0,90.0,
+09/12/2026 00:36,3,Cerveja Heineken 330ml,Entrada,96,4.5,432.0,
+09/12/2026 00:37,4,Chocolate Snickers,Entrada,40,2.0,80.0,
+09/12/2026 00:39,1,Coca-Cola Lata 350ml,Venda,35,4.5,157.5,
+09/12/2026 00:39,2,Salgado Assado Frango,Venda,18,7.0,126.0,
+09/12/2026 00:39,3,Cerveja Heineken 330ml,Venda,80,8.5,680.0,
+09/12/2026 00:40,4,Chocolate Snickers,Venda,5,5.0,25.0,
+09/12/2026 00:40,1,Coca-Cola Lata 350ml,Perda,3,2.5,7.5,Lata amassada no transporte
